@@ -1,0 +1,1 @@
+Coloca aquí tu firebase-key.json (cuenta de servicio). No subas este archivo a GitHub.
